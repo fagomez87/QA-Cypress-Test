@@ -1,10 +1,10 @@
 {
   "devDependencies": {
-    "cypress": "^13.5.0"
+    "cypress": "^13.15.1"
   },
   "name": "qa-project",
   "version": "1.0.0",
-  "description": "QA Automation test scenario for DEPT® candidates",
+  "description": "QA Automation test scenario",
   "main": "index.js",
   "dependencies": {
     "aggregate-error": "^3.1.0",
@@ -179,7 +179,7 @@
     "yauzl": "^2.10.0"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "cypress run"
   },
   "author": "Fernando Gomez",
   "license": "ISC"
